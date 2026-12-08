@@ -55,3 +55,10 @@ Student 2: [Mark Aziz Sedky]
 
 The purpose of this project is to demonstrate GitHub collaboration skills, including repositories, Issues, branches, commits, Pull Requests, and peer reviews.
 
+## 9. How the Service Works
+
+1. A student or staff member submits an IT support request.
+2. The IT support team receives the request.
+3. The team reviews and investigates the problem.
+4. The request status is updated.
+5. The user receives information about the resolution.
