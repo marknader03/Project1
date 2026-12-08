@@ -1,57 +1,45 @@
-# University-IT-Help-Desk
-1. Project Overview
+Team Contributions
 
-The University IT Help Desk is a cloud-enabled service designed to help university students and staff report technical problems and receive IT support.
+Project Name
 
-2. Problem Statement
+University IT Help Desk
 
-Students and university staff often face technical problems such as Wi-Fi connection issues, computer malfunctions, and difficulties accessing university systems.
+Team Members
 
-Reporting these problems and following up on their solutions can be difficult and time-consuming. Our project proposes a centralised service to make this process easier and more organised.
+Mark Nader – Project Coordinator
 
-3. Proposed Idea
+Created the GitHub repository.
 
-The University IT Help Desk will provide the following features:
+Prepared the project overview and problem statement.
 
-An online form for submitting technical support requests.
+Created and organised GitHub Issues.
 
-The ability to describe technical problems.
+Managed project documentation.
 
-A system for tracking support request status.
+Mark Aziz – Documentation and Review
 
-A way for IT support staff to manage reported problems.
+Developed the proposed project idea.
 
-Notifications when a request is updated.
+Identified target users and expected benefits.
 
-4. Target Users
+Prepared team contribution documentation.
 
-University students.
+Reviewed and commented on Pull Requests.
 
-University professors.
+Team Collaboration
 
-Administrative staff.
+Both team members participated in:
 
-University IT support team.
+Creating branches.
 
-5. Expected Benefits
+Making commits.
 
-Faster reporting of technical problems.
+Opening Pull Requests.
 
-Better communication between users and IT support.
+Reviewing changes.
 
-Easier tracking of support requests.
+Merging approved changes.
 
-Better organisation of university IT services.
+Conclusion
 
-6. Project Team
-
-This project is prepared by two students as part of the Advanced Information Systems course.
-
-Student 1: [Mark Nader Kamal]
-
-Student 2: [Mark Aziz Sedky]
-
-7. Project Purpose
-
-The purpose of this project is to demonstrate GitHub collaboration skills, including repositories, Issues, branches, commits, Pull Requests, and peer reviews.
-
+Both students collaborated using GitHub to organise project tasks, manage changes, and practise teamwork through version control.
