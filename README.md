@@ -55,11 +55,3 @@ Student 2: [Mark Aziz Sedky]
 
 The purpose of this project is to demonstrate GitHub collaboration skills, including repositories, Issues, branches, commits, Pull Requests, and peer reviews.
 
-## 8. Common IT Problems
-
-- Wi-Fi connection problems.
-- Computer hardware and software issues.
-- University account login problems.
-- Problems accessing online learning platforms.
-- Printer and laboratory equipment issues.
-- 
