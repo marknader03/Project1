@@ -47,9 +47,9 @@ Better organisation of university IT services.
 
 This project is prepared by two students as part of the Advanced Information Systems course.
 
-Student 1: [Your Name]
+Student 1: [Mark Nader Kamal]
 
-Student 2: [Teammate Name]
+Student 2: [Mark Aziz Sedky]
 
 7. Project Purpose
 
