@@ -6,7 +6,7 @@ University IT Help Desk
 
 Team Members
 
-Mark Nader kamal (29672)– Project Coordinator
+Mark Nader Kamal (29672)– Project Coordinator
 
 Created the GitHub repository.
 
@@ -16,7 +16,7 @@ Created and organised GitHub Issues.
 
 Managed project documentation.
 
-Mark Aziz sedky (29670) – Documentation and Review
+Mark Aziz Sedky (29670) – Documentation and Review
 
 Developed the proposed project idea.
 
